@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "apkUrl": "https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.5/OurKids-v0.1.5-debug.apk",
-  "sizeBytes": 1665955,
-  "sha256": "639bc670f3d415bbcaceb246f3d58b4d56ace9939a67b5654f3444461b3e97fd",
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "apkUrl": "https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.6/OurKids-v0.1.6-debug.apk",
+  "sizeBytes": 1668855,
+  "sha256": "8c00f0214f90b39c08b9ac8ca350236a6da307b26708f1614b4cb86b05b961b9",
   "notes": "최신 버전"
 }
