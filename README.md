@@ -1,7 +1,7 @@
 # 우리 아이들
 
-## 최신 버전 — v0.1.7
+## 최신 버전 — v0.1.8
 
-- 다운로드: [OurKids-v0.1.7-debug.apk](https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.7/OurKids-v0.1.7-debug.apk)
-- 크기: 1,679,399 bytes (약 1.60 MB)
-- SHA-256: `2a92b831f9b2`
+- 다운로드: [OurKids-v0.1.8-debug.apk](https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.8/OurKids-v0.1.8-debug.apk)
+- 크기: 1,721,167 bytes (약 1.64 MB)
+- SHA-256: `8658674a5ae0`
