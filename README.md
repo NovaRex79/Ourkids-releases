@@ -1,11 +1,12 @@
 # 우리 아이들
 
-## 최신 버전 — v0.1.21
+## 최신 버전 — v0.1.22
 
-- 다운로드: [OurKids-v0.1.21-debug.apk](https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.21/OurKids-v0.1.21-debug.apk)
-- 크기: 3,445,678 bytes (약 3.29 MB)
-- SHA-256: `cf425f478c81`
+- 다운로드: [OurKids-v0.1.22-debug.apk](https://github.com/NovaRex79/Ourkids-releases/releases/download/v0.1.22/OurKids-v0.1.22-debug.apk)
+- 크기: 3,745,182 bytes (약 3.57 MB)
+- SHA-256: `b39d358bc919`
 
 ---
 
+- v0.1.22: 오차 큰 기지국 위치로 인한 이동 알림 오발 방지 · 도보·자전거 중 작은 튐 보강 · 집 부근 어떤 Wi-Fi든 집으로 인식 · 설정 창 색 구분 아코디언 개편(맨 위 업데이트·키보드 가림 수정) · 앱 내장 카메라 QR 스캐너(카메라 권한 추가)
 - v0.1.21: 설정 탭 정리(보안·연결 / 연결폰 관리 / 알림·호출 / 화면·앱) + ⓘ 정보창 · 방장 연결폰 관리(내보내기·차단·해제) · 실시간 도보·차량 예측 삭제(지하철 예측+도착 예정 시각, 실측 보간)
